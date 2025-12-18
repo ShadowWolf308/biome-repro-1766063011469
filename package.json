@@ -9,7 +9,11 @@
 		"check": "biome check",
 		"ci": "biome ci"
 	},
+	"dependencies": {
+		"react": "19.2.3"
+	},
 	"devDependencies": {
-		"@biomejs/biome": "2.3.10"
+		"@biomejs/biome": "2.3.10",
+		"@types/react": "19.2.7"
 	}
 }
